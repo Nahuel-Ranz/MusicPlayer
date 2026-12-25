@@ -9,6 +9,9 @@ dist/
 web-build/
 expo-env.d.ts
 
+# vscode
+.vscode/
+
 # Native
 .kotlin/
 *.orig.*
@@ -16,6 +19,7 @@ expo-env.d.ts
 *.p8
 *.p12
 *.key
+*.keystore
 *.mobileprovision
 
 # Metro
@@ -32,6 +36,7 @@ yarn-error.*
 
 # local env files
 .env*.local
+.env
 
 # typescript
 *.tsbuildinfo
